@@ -47,7 +47,7 @@ Steps to reproduce:
 
 ## Author
 
-**Muhammad Faizan** — MPhil Molecular Biology candidate, Center of Excellence in Molecular Biology (CEMB), University of the Punjab, Lahore, Pakistan.
+**Muhammad Faizan** — BS Hons Applied Microbiology, University of Veterinary and Animal Science Lahore, Pakistan.
 
 Research interests: oncology, host–pathogen interactions, tumor microbiota, biomarker discovery.
 
